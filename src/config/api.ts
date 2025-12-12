@@ -1,5 +1,7 @@
-export const API_BASE_URL = 'https://7cvccltb-3000.inc1.devtunnels.ms/api/super-agent';
-export const ADMIN_API_BASE_URL = 'https://7cvccltb-3000.inc1.devtunnels.ms/api/super-admin';
+// export const API_BASE_URL = 'https://7cvccltb-3000.inc1.devtunnels.ms/api/super-agent';
+// export const ADMIN_API_BASE_URL = 'https://7cvccltb-3000.inc1.devtunnels.ms/api/super-admin';
+export const API_BASE_URL = 'https://api.adhyan.guru/api/super-agent';
+export const ADMIN_API_BASE_URL = 'https://api.adhyan.guru/api/super-admin';
 
 export const getAuthHeaders = (token?: string, includeContentType: boolean = true) => {
   const headers: Record<string, string> = {};
